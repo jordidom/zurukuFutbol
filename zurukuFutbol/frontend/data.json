@@ -1,0 +1,72 @@
+{
+  "competitions": [
+    { "code": "PD", "name": "LaLiga" },
+    { "code": "PL", "name": "Premier League" }
+  ],
+  "featured": [
+    { "tag": "PORTADA", "title": "Resultados del fin de semana", "subtitle": "Marcadores, calendario y tabla." },
+    { "tag": "CLASIFICACIÓN", "title": "La lucha por la cima", "subtitle": "Revisa quién sube y quién baja." },
+    { "tag": "DESTACADO", "title": "Partido de la jornada", "subtitle": "Análisis rápido y estadísticas básicas." }
+  ],
+  "news": [
+    { "category": "ÚLTIMA HORA", "date": "02/03/2026", "title": "Nueva jornada", "summary": "Ya puedes consultar partidos y tabla." },
+    { "category": "FICHAJES", "date": "01/03/2026", "title": "Mercado activo", "summary": "Rumores y movimientos en varias ligas." },
+    { "category": "ANÁLISIS", "date": "28/02/2026", "title": "Claves del fin de semana", "summary": "Lo más importante de la jornada." }
+  ],
+  "matches": [
+    {
+      "id": 1,
+      "competition_code": "PD",
+      "competition": "LaLiga",
+      "matchday": 27,
+      "kickoff": "2026-03-02T21:00:00+01:00",
+      "venue": "Estadi Mallorca Son Moix",
+      "home_team": "RCD Mallorca",
+      "away_team": "Real Sociedad",
+      "home_goals": 0,
+      "away_goals": 1,
+      "status": "FT",
+      "note": "FINAL"
+    },
+    {
+      "id": 2,
+      "competition_code": "PD",
+      "competition": "LaLiga",
+      "matchday": 28,
+      "kickoff": "2026-03-08T18:30:00+01:00",
+      "venue": "Estadi Mallorca Son Moix",
+      "home_team": "RCD Mallorca",
+      "away_team": "RCD Espanyol",
+      "home_goals": null,
+      "away_goals": null,
+      "status": "NS",
+      "note": "PRÓXIMO"
+    },
+    {
+      "id": 3,
+      "competition_code": "PL",
+      "competition": "Premier League",
+      "matchday": 28,
+      "kickoff": "2026-03-03T20:45:00+01:00",
+      "venue": "Anfield",
+      "home_team": "Liverpool",
+      "away_team": "Arsenal",
+      "home_goals": null,
+      "away_goals": null,
+      "status": "NS",
+      "note": "PRÓXIMO"
+    }
+  ],
+  "standings": {
+    "PD": [
+      { "position": 1, "team": "Real Madrid", "points": 60, "played": 26, "won": 19, "draw": 3, "lost": 4, "gf": 55, "ga": 20, "gd": 35, "form": "WWDWW" },
+      { "position": 2, "team": "FC Barcelona", "points": 58, "played": 26, "won": 18, "draw": 4, "lost": 4, "gf": 52, "ga": 22, "gd": 30, "form": "WDWWW" },
+      { "position": 3, "team": "Atlético", "points": 53, "played": 26, "won": 16, "draw": 5, "lost": 5, "gf": 45, "ga": 25, "gd": 20, "form": "DWWWL" }
+    ],
+    "PL": [
+      { "position": 1, "team": "Liverpool", "points": 65, "played": 28, "won": 20, "draw": 5, "lost": 3, "gf": 62, "ga": 24, "gd": 38, "form": "WWDWW" },
+      { "position": 2, "team": "Man City", "points": 63, "played": 28, "won": 19, "draw": 6, "lost": 3, "gf": 60, "ga": 26, "gd": 34, "form": "WWLWW" },
+      { "position": 3, "team": "Arsenal", "points": 58, "played": 28, "won": 17, "draw": 7, "lost": 4, "gf": 54, "ga": 28, "gd": 26, "form": "WDDWL" }
+    ]
+  }
+}
